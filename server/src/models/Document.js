@@ -3,7 +3,7 @@ import mongoose from "mongoose";
 const documentSchema = new mongoose.Schema({
     uploadedBy:{
         type:mongoose.Schema.Types.ObjectId,
-        ref:"USer",
+        ref:"User",
         required:true
     },
 
